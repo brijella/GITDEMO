@@ -1,0 +1,52 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    /* This line for how much storage we will get marked by red color  */
+    height :400px;
+    /* This line for container side border color and shape size */
+    border: 2px solid red;
+    /* To display Row wise mean in term of verticle direction */
+    display: flex;
+    /* flex-direction: row; */
+    /* This line tells how space it will takes */
+    /* flex-wrap:wrap reverse; */
+    /* gap: 10px; */
+    /* row-gap:10px; */
+    /* column-gap: 10px */
+    /* This will do both wrap and gapping in row */
+    flex-flow: wrap row;
+    /* flex-start is default where it start from  */
+    justify-content: flex-start;
+    /* This line is for centering the text how set the task as and where ever we want */
+    /* align-items: center; */
+    align-content: space-between;
+}
+.box {
+    /* This line is for to make give boxe shaps and also for color */
+    border: 2px solid green;
+    /* this line is for line break of box content */
+    margin: 10px 0;
+    width: 80px;
+}
+
+#box-1{
+    /* this will change place value of this box */
+    order: 1;
+    /* this is for addition space  */
+    flex-grow: 1;
+    /* for shrink remove wrap of box and for visiabl result chnage flex staart to center this will srink the box at 1st priorty*/
+    flex-shrink: 2;
+    /* this is for proper indextation */
+    flex-basis: 25%;
+    flex: 00 200px;
+}
+
+#box-1{
+    order: 4;
+    flex-grow: 2;
+    flex-shrink: 2;
+    align-self: stretch;
+}

@@ -17,15 +17,20 @@
 .Abo{
     /* position: absolute; */
     background-color: green;
+    z-index: 1;
 }
 .Rel{
     position: relative;
     background-color: blue;
     /* top: 50px; */
     /* left: 100px; */
+    z-index: 2;
 }
 .Fix{
     background-color: brown;
+    position: sticky;
+    /* top:300px; */
+    /* left:130px;/ */
 }
 .Sti{
     background-color: silver;

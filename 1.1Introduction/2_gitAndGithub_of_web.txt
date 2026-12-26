@@ -8,16 +8,15 @@ git
 >> Collaboration
 >> Recovery
 
-DOWNLOAD git and loging to github online 
-github 
-gitbucket 
-gitlabs 
-gitpod
+FIRST THING MUST CHECK AT FIRST :-
+     DOWNLOAD git and loging to github online github 
+     gitbucket 
+     gitlabs 
+     gitpod
 
    >> for 1st you need to configure to git 
+   git config -0 global user.email "srbrijeshm0@gmail.c
    git config --global user.name "brijella"
-   git config --global user.email "srbrijeshm0@gmail.com"
-
 optional
    >> git config --global color.ui auto
 

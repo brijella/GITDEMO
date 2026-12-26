@@ -1,0 +1,29 @@
+.container {
+    /* text-align: justify;
+    width: 400px;
+    height: 400px;
+    border: 1px solid red;
+    overflow: auto; */
+    /* This will hides the or remaining parts of the paragraph */
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+
+    /* this will directly in class over another class */
+    /* img {
+        float: right;
+    } */
+     text-align: justify;
+}
+.container{
+    overflow: auto;
+}
+.img1 {
+    float: right;
+}
+.img2{
+    float: right;
+}
+
+.p1 {
+    clear: ;
+}

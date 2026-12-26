@@ -1,0 +1,50 @@
+
+/* Apply box sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* Remove default body margin */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Center the card horizontally and vertically */
+main {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+/* Card section */
+section {
+    width: 50vw;
+    margin: 10vh auto;
+}
+
+/* Image container */
+.image-container {
+    width: 100%;
+}
+
+/* Image styling */
+.image-container img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Button styling */
+.tap-button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #ffb900, #00ce43);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border: none;
+    cursor: pointer;
+}

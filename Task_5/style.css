@@ -1,0 +1,46 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+html, body { height: 100%;  background: #fff; }
+
+/* ---------- NAVBAR (float + inline-block, no flex) ---------- */
+.navbar { height: 12vh; width: 100%; padding: 0 5vw; }
+.navbar::after { content: ""; display: block; clear: both; }
+
+.logo { float: left; width: 20%; line-height: 12vh; font-size: 2.2vw; font-weight: bold; color: #1f2d3d; }
+
+.nav-links { float: left; width: 55%; text-align: center; line-height: 12vh; }
+.nav-links a { display: inline-block; margin: 0 1vw; font-size: 1.2vw; color: #1f2d3d; text-decoration: none; }
+.nav-links a:hover { color: #1fa5c8; }
+
+.username { float: right; margin-top: 3vh; padding: 1.8vh 2vw; font-size: 1.1vw; font-weight: bold;
+            color: #137f9c; background: #d4eef5; border-radius: 1vw; }
+
+/* ---------- HERO (two floated divs) ---------- */
+.hero { height: 88vh; width: 100%; padding: 0 5vw; }
+.hero::after { content: ""; display: block; clear: both; }
+
+.hero-left, .hero-right { float: left; width: 50%; height: 88vh; position: relative; }
+
+/* vertical centering using position */
+.hero-content { position: absolute; top: 50%; left: 0; width: 90%; transform: translateY(-50%); }
+
+.hero-left h1 { font-size: min(3.6vw,6vh); line-height: 1.4; color: #3a4f66; }
+.hero-left h1 span { color: #1fa5c8; }
+.hero-left p { margin: 2vh 0 4vh; font-size: min(1.2vw 2.2vw); line-height: 1.6; color: #8896a6; }
+.btn { display: inline-block; padding: 2.5vh 4vw; font-size: 1.2vw; font-weight: bold; color: #fff;
+       background: #2bb5cf; border-radius: 1vw; text-decoration: none; }
+.btn:hover { background: #1fa5c8; }
+
+.hero-right img { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+                  height: 60vh; width: auto; max-width: 90%; }
+.btn {
+    display: inline-block;
+    padding: 2vh 3vw;
+    font-size: min(1.2vw,2.4vh);
+    font-wight:bold;
+    color: #fff;
+    background:#2bb5cf;
+    border:none;
+    cursor: pointer;
+    border-radius: 1vw;
+    text-decoration: none;
+}
